@@ -1,0 +1,189 @@
+{
+  "default": {
+    "period": {
+      "start": "2026-01-05",
+      "end": "2026-03-29"
+    },
+    "cutoff": "2026-03-29",
+    "latest_test": {
+      "test_id": "US-BS-W2",
+      "round": "W2",
+      "end_date": "2026-03-29"
+    },
+    "metrics": {
+      "spend": 3037310.0679096007,
+      "platform_revenue": 12844226.206476148,
+      "incremental_revenue": 8220566.8334911475,
+      "platform_roas": 4.228816261527116,
+      "iroas": 2.706528688112792,
+      "incremental_profit": 415328.0021566809,
+      "row_count": 5040,
+      "coverage": {
+        "exact": 28,
+        "proxy": 2,
+        "uncalibrated": 0,
+        "proxy_cells": [
+          "AU|affiliate",
+          "JP|online_video"
+        ],
+        "uncalibrated_cells": [],
+        "total": 30
+      }
+    },
+    "channels": {
+      "brand_search": {
+        "spend": 460713.06977019896,
+        "platform": 3341152.761785504,
+        "incremental": 824296.4728611633
+      },
+      "paid_search": {
+        "spend": 918561.463329751,
+        "platform": 4234192.551784872,
+        "incremental": 3549765.8260629983
+      },
+      "paid_social": {
+        "spend": 706642.0332762006,
+        "platform": 2415234.7665022807,
+        "incremental": 1969704.3859038993
+      },
+      "programmatic": {
+        "spend": 350350.89719239215,
+        "platform": 817171.3015090079,
+        "incremental": 437665.43580249423
+      },
+      "online_video": {
+        "spend": 266932.5505214864,
+        "platform": 704411.5409978476,
+        "incremental": 467340.93875286693
+      },
+      "affiliate": {
+        "spend": 334110.0538195734,
+        "platform": 1332063.2838966406,
+        "incremental": 971793.7741077177
+      }
+    }
+  },
+  "planner": {
+    "total": 1160000.0,
+    "locked_by_default": [
+      "brand_search"
+    ],
+    "current": {
+      "total": 1160000.0,
+      "revenue": 3053142.2991419337,
+      "profit": 122319.76563961199,
+      "rows": [
+        {
+          "channel": "brand_search",
+          "budget": 180000.0,
+          "revenue": 278133.0458845654,
+          "marginal": 0.8992608561968591
+        },
+        {
+          "channel": "paid_search",
+          "budget": 340000.0,
+          "revenue": 1251598.7064805443,
+          "marginal": 2.142356745645458
+        },
+        {
+          "channel": "paid_social",
+          "budget": 280000.0,
+          "revenue": 869165.7683892668,
+          "marginal": 1.80655082718119
+        },
+        {
+          "channel": "programmatic",
+          "budget": 140000.0,
+          "revenue": 175097.39479551048,
+          "marginal": 0.7278757514606395
+        },
+        {
+          "channel": "online_video",
+          "budget": 105000.0,
+          "revenue": 163087.10417776788,
+          "marginal": 0.9039323411641155
+        },
+        {
+          "channel": "affiliate",
+          "budget": 115000.0,
+          "revenue": 316060.2794142788,
+          "marginal": 1.599475831180184
+        }
+      ]
+    },
+    "recommended": {
+      "feasible": true,
+      "allocation": {
+        "brand_search": 180000.0,
+        "paid_search": 423886.511288639,
+        "paid_social": 301346.62153537973,
+        "programmatic": 80000.0,
+        "online_video": 65000.0,
+        "affiliate": 109766.86717598142
+      },
+      "total": 1160000.0,
+      "revenue": 3142436.664319769,
+      "profit": 159823.399014303,
+      "margin": 0.42,
+      "locked": [
+        "brand_search"
+      ],
+      "rows": [
+        {
+          "channel": "brand_search",
+          "locked": true,
+          "current": 180000.0,
+          "recommended": 180000.0,
+          "delta": 0.0,
+          "marginal": 0.8992608561968591
+        },
+        {
+          "channel": "paid_search",
+          "locked": false,
+          "current": 340000.0,
+          "recommended": 423886.511288639,
+          "delta": 83886.51128863898,
+          "marginal": 1.6739422493508
+        },
+        {
+          "channel": "paid_social",
+          "locked": false,
+          "current": 280000.0,
+          "recommended": 301346.62153537973,
+          "delta": 21346.62153537973,
+          "marginal": 1.6739422493508
+        },
+        {
+          "channel": "programmatic",
+          "locked": false,
+          "current": 140000.0,
+          "recommended": 80000.0,
+          "delta": -60000.0,
+          "marginal": 1.1173351414010666
+        },
+        {
+          "channel": "online_video",
+          "locked": false,
+          "current": 105000.0,
+          "recommended": 65000.0,
+          "delta": -40000.0,
+          "marginal": 1.3230657951981808
+        },
+        {
+          "channel": "affiliate",
+          "locked": false,
+          "current": 115000.0,
+          "recommended": 109766.86717598142,
+          "delta": -5233.132824018583,
+          "marginal": 1.6739422493508003
+        }
+      ]
+    }
+  },
+  "data_counts": {
+    "facts": 5040,
+    "lift_tests": 56,
+    "fx": 420,
+    "campaigns": 60
+  }
+}

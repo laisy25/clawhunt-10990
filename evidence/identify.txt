@@ -1,0 +1,14 @@
+Incrementality Desk — identifying fingerprint
+brief_sha256    6e9b86f52f962bd176b550e293141117b74dad7cccf134fe7daac4436aaefa2e
+dataset_sha256  b73fd25dcb902af282b9450a545bb7c0cc62941378aa72bef74f41a5077b744c
+combined_sha256 9d6858871a8fe9f07f9d9ba8842ed0d9b7e490590c611b0914072b4325158286
+  43a296e8fce1ce08391af2a6a2a2541d4a3e10064322dcf14fe05d728b5051be  input/ad_facts.csv
+  8b638401d4ad9eb11f7cfbe553d270174501525181d6bb72590fa30e91d1f2f1  input/fx_rates.csv
+  c0fb552c15a45cfee0dbb39faad351d9a9ab96387f1becc9ca19963b66b79a70  input/lift_tests.csv
+  5103843296b1a99e54ff146df6a155a127fdb443f8ec7531d3120aeaae09ad4a  input/response_curves.csv
+  6d9f37b595845326c9b0de59f15638dce5dae5771c941d0ff366d85657891bd6  input/budget_plan.csv
+  5ec98822e7d719d2b007c3fc66ae953eef3b4230d56d7dc87a4bc369537df8ab  input/dimensions.csv
+  6ee34c3e2e28531fbab485cc628d32c9b2a9eb5b929126aa690078437ada6688  input/config.json
+
+Compare these only with packages the reviewer is authorized to inspect.
+Identical hashes indicate identical bytes; semantic similarity needs human review.

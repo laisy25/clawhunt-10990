@@ -1,0 +1,17 @@
+Incrementality Desk — byte-level duplicate check
+
+Package: clawhunt-10990
+Authored files compared: 37
+Excluded: evidence/, caches, VCS metadata, and standard LICENSE/LICENSE-DATA text.
+
+Other: 10718 — 19 authored files
+  same relative path + same bytes: 0
+  same content bytes under any path: 0
+
+Other: 9836 — 58 authored files
+  same relative path + same bytes: 0
+  same content bytes under any path: 0
+
+Interpretation: 0 matching substantive files is consistent with independent work.
+It does not by itself prove semantic originality; scenario, mechanism and data must be read.
+Only packages the reviewer is authorized to inspect should be passed to this script.

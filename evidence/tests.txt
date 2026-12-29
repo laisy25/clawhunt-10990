@@ -1,0 +1,19 @@
+Incrementality Desk — verification record
+tested_git_commit: 914172a90c384d9916b60be768f276378ec91636
+tested_content_manifest: bf2381ef63eee3d9378a9b2c9fcff8fdeb38922719d6b55ee18e61e821dee337
+tested_manifest_file_count: 40
+tested_at: 2026-12-29T14:10:36+08:00
+python: 3.14.0
+pytest: 9.2.0
+playwright: 1.62.0
+chromium: 151.0.7922.34
+network: browser contexts created with offline=True; page loaded via file://
+command: python -m pytest -q tests
+
+.............                                                            [100%]
+13 passed in 8.21s
+
+exit_code: 0
+
+The evidence directory is excluded from the tested-content manifest, so adding
+this record does not alter the functional files it identifies.
