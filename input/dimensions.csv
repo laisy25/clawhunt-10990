@@ -1,0 +1,12 @@
+kind,code,label,sort_order,currency
+market,US,美国,0,USD
+market,UK,英国,1,GBP
+market,DE,德国,2,EUR
+market,JP,日本,3,JPY
+market,AU,澳大利亚,4,AUD
+channel,brand_search,品牌搜索,0,
+channel,paid_search,效果搜索,1,
+channel,paid_social,社交信息流,2,
+channel,programmatic,程序化展示,3,
+channel,online_video,在线视频,4,
+channel,affiliate,联盟营销,5,

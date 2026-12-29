@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1740" viewBox="0 0 1440 1740">
+<title>增投台 · visual reference board</title>
+<desc>Original layout reference for the Incrementality Desk: an editorial trading-desk visual system, review and budget plan.</desc>
+<rect x="0" y="0" width="1440" height="1740" fill="#f1ebde" rx="0"/>
+<rect x="0" y="0" width="1440" height="300" fill="#102a25" rx="0"/>
+<line x1="64" y1="40" x2="1376" y2="40" stroke="#f7f1e4" stroke-width="1" opacity="0.24"/>
+<rect x="0" y="294" width="1440" height="6" fill="#c9563f" rx="0"/>
+<text x="64" y="80" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b9cec7" text-anchor="start" font-weight="700" letter-spacing="0.14em">INCREMENTALITY DESK  /  VISUAL REFERENCE  /  ISSUE 01</text>
+<text x="62" y="190" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="102" fill="#f7f1e4" text-anchor="start" font-weight="700" letter-spacing="0.02em">增投台</text>
+<text x="68" y="230" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="19" fill="#d5e2dd" text-anchor="start" font-weight="400" letter-spacing="0.03em">跨渠道投放复盘与增量预算再分配</text>
+<text x="1376" y="78" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b9cec7" text-anchor="end" font-weight="700" letter-spacing="0.08em">Q1 2026  /  84 DAYS</text>
+<text x="1376" y="102" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b9cec7" text-anchor="end" font-weight="700" letter-spacing="0.08em">5 MARKETS  ×  6 CHANNELS</text>
+<rect x="1178" y="127" width="198" height="35" fill="#102a25" rx="0" stroke="#c9563f" stroke-width="1"/>
+<text x="1277" y="150" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" fill="#f0b4a5" text-anchor="middle" font-weight="700" letter-spacing="0.1em">SYNTHETIC DATA</text>
+<text x="1376" y="246" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" fill="#95ada5" text-anchor="end" font-weight="700" letter-spacing="0.06em">EDITORIAL TRADING DESK  /  SELF-DRAWN SVG + CSS</text>
+<text x="64" y="350" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.12em">DESIGN PRINCIPLES</text>
+<text x="64" y="397" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="35" fill="#102a25" text-anchor="start" font-weight="700">编辑式交易台，而不是数据模板。</text>
+<text x="64" y="431" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#34433e" text-anchor="start" font-weight="400">米白纸面 / 深墨绿刊头 / 珊瑚强调 · 衬线标题 + 等宽数字 · 图表自绘，无渐变，无外部素材</text>
+<text x="760" y="340" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.12em">PALETTE</text>
+<rect x="760" y="352" width="94" height="28" fill="#f1ebde" rx="0" stroke="#d8cebb" stroke-width="1"/>
+<text x="760" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">PAPER</text>
+<text x="760" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#F1EBDE</text>
+<rect x="862" y="352" width="94" height="28" fill="#fbf7ee" rx="0" stroke="#d8cebb" stroke-width="1"/>
+<text x="862" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">PANEL</text>
+<text x="862" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#FBF7EE</text>
+<rect x="964" y="352" width="94" height="28" fill="#102a25" rx="0" stroke="#d8cebb" stroke-width="1"/>
+<text x="964" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">INK</text>
+<text x="964" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#102A25</text>
+<rect x="1066" y="352" width="94" height="28" fill="#c9563f" rx="0" stroke="#a9422f" stroke-width="1"/>
+<text x="1066" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">CORAL</text>
+<text x="1066" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#C9563F</text>
+<rect x="1168" y="352" width="94" height="28" fill="#ac7b2d" rx="0" stroke="#e5cf9f" stroke-width="1"/>
+<text x="1168" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">GOLD</text>
+<text x="1168" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#AC7B2D</text>
+<rect x="1270" y="352" width="94" height="28" fill="#1e665a" rx="0" stroke="#c7ded8" stroke-width="1"/>
+<text x="1270" y="397" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">TEAL</text>
+<text x="1270" y="412" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400">#1E665A</text>
+<line x1="64" y1="448" x2="1376" y2="448" stroke="#d7cdbb" stroke-width="1"/>
+<text x="64" y="476" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.12em">01 / REVIEW</text>
+<text x="960" y="476" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.12em">02 / PLAN</text>
+<text x="944" y="476" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" fill="#60675e" text-anchor="end" font-weight="400">1440 DESKTOP</text>
+<text x="1376" y="476" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" fill="#60675e" text-anchor="end" font-weight="400">1440 DESKTOP</text>
+<rect x="64" y="490" width="880" height="1134" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<rect x="64" y="490" width="880" height="78" fill="#102a25" rx="0"/>
+<text x="86" y="522" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="28" fill="#f7f1e4" text-anchor="start" font-weight="700" letter-spacing="0.03em">增投台</text>
+<text x="86" y="543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#b9cec7" text-anchor="start" font-weight="700" letter-spacing="0.1em">INCREMENTALITY DESK</text>
+<text x="226" y="526" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" fill="#f7f1e4" text-anchor="start" font-weight="600" letter-spacing="0.04em">01 复盘</text>
+<line x1="226" y1="539" x2="277" y2="539" stroke="#c9563f" stroke-width="3"/>
+<text x="302" y="526" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="12" fill="#9bb5ad" text-anchor="start" font-weight="500" letter-spacing="0.04em">02 预算规划</text>
+<text x="922" y="518" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#95ada5" text-anchor="end" font-weight="700" letter-spacing="0.05em">84 DAYS  ·  5 MARKETS  ·  6 CHANNELS</text>
+<text x="88" y="591" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.12em">01 / REVIEW</text>
+<text x="88" y="623" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="29" fill="#102a25" text-anchor="start" font-weight="700">先看清楚，再决定加投到哪里</text>
+<text x="88" y="646" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="11" fill="#34433e" text-anchor="start" font-weight="400">平台 ROAS 回答“被记了多少”，iROAS 回答“多投一元真正带回了多少”。</text>
+<rect x="88" y="664" width="832" height="64" fill="#fbf7ee" rx="0" stroke="#c9bea9" stroke-width="1"/>
+<line x1="88" y1="664" x2="920" y2="664" stroke="#102a25" stroke-width="2"/>
+<text x="100" y="681" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.04em">开始日期</text>
+<text x="100" y="702" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#102a25" text-anchor="start" font-weight="400">2026/01/05</text>
+<line x1="100" y1="710" x2="236" y2="710" stroke="#d7cdbb" stroke-width="1"/>
+<text x="248" y="681" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.04em">结束日期</text>
+<text x="248" y="702" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#102a25" text-anchor="start" font-weight="400">2026/03/29</text>
+<line x1="248" y1="710" x2="384" y2="710" stroke="#d7cdbb" stroke-width="1"/>
+<text x="396" y="681" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.04em">市场</text>
+<text x="396" y="702" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#102a25" text-anchor="start" font-weight="400">全部市场</text>
+<line x1="396" y1="710" x2="500" y2="710" stroke="#d7cdbb" stroke-width="1"/>
+<text x="512" y="681" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.04em">渠道</text>
+<text x="512" y="702" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#102a25" text-anchor="start" font-weight="400">全部渠道</text>
+<line x1="512" y1="710" x2="628" y2="710" stroke="#d7cdbb" stroke-width="1"/>
+<text x="640" y="681" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.04em">广告系列搜索</text>
+<text x="640" y="702" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#60675e" text-anchor="start" font-weight="400">例如 JP-PS-01</text>
+<rect x="88" y="741" width="132" height="82" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="88" y1="741" x2="220" y2="741" stroke="#102a25" stroke-width="3"/>
+<text x="98" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.03em">投放花费</text>
+<text x="98" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$3,037,310</text>
+<rect x="228" y="741" width="132" height="82" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="228" y1="741" x2="360" y2="741" stroke="#102a25" stroke-width="3"/>
+<text x="238" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.03em">平台归因收入</text>
+<text x="238" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$12,844,226</text>
+<rect x="368" y="741" width="132" height="82" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="368" y1="741" x2="500" y2="741" stroke="#102a25" stroke-width="3"/>
+<text x="378" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.03em">增量收入</text>
+<text x="378" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$8,220,567</text>
+<rect x="508" y="741" width="132" height="82" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="508" y1="741" x2="640" y2="741" stroke="#102a25" stroke-width="3"/>
+<text x="518" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.03em">平台 ROAS</text>
+<text x="518" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">4.23x</text>
+<rect x="648" y="741" width="132" height="82" fill="#102a25" rx="0" stroke="#102a25" stroke-width="1"/>
+<line x1="648" y1="741" x2="780" y2="741" stroke="#c9563f" stroke-width="3"/>
+<text x="658" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#c7dad3" text-anchor="start" font-weight="700" letter-spacing="0.03em">增量 ROAS</text>
+<text x="658" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#f7f1e4" text-anchor="start" font-weight="700" letter-spacing="-0.03em">2.71x</text>
+<rect x="788" y="741" width="132" height="82" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="788" y1="741" x2="920" y2="741" stroke="#102a25" stroke-width="3"/>
+<text x="798" y="760" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="700" letter-spacing="0.03em">增量利润</text>
+<text x="798" y="791" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$415,328</text>
+<text x="90" y="841" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.2" fill="#60675e" text-anchor="start" font-weight="400">单元校准：28 实测  ·  2 代理  ·  0 未校准；代理：日本·在线视频、澳大利亚·联盟营销</text>
+<rect x="88" y="856" width="512" height="274" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<rect x="608" y="856" width="312" height="274" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<text x="104" y="878" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">FIG. 01</text>
+<text x="104" y="899" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="17" fill="#102a25" text-anchor="start" font-weight="700">每日花费与收入</text>
+<text x="582" y="880" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="end" font-weight="400">USD / 日</text>
+<text x="104" y="919" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#34433e" text-anchor="start" font-weight="400">花费</text>
+<line x1="128" y1="916" x2="148" y2="916" stroke="#ac7b2d" stroke-width="2.5"/>
+<text x="174" y="919" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#34433e" text-anchor="start" font-weight="400">平台收入</text>
+<line x1="214" y1="916" x2="234" y2="916" stroke="#1e665a" stroke-width="2.5"/>
+<text x="260" y="919" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#34433e" text-anchor="start" font-weight="400">增量收入</text>
+<line x1="300" y1="916" x2="320" y2="916" stroke="#c9563f" stroke-width="2.5"/>
+<text x="622" y="878" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">FIG. 02</text>
+<text x="622" y="899" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="17" fill="#102a25" text-anchor="start" font-weight="700">渠道效率对照</text>
+<text x="904" y="880" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="end" font-weight="400">ROAS</text>
+<rect x="622" y="912" width="7" height="7" fill="#1e665a" rx="0"/>
+<text x="633" y="919" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#34433e" text-anchor="start" font-weight="400">平台 ROAS</text>
+<rect x="690" y="912" width="7" height="7" fill="#c9563f" rx="0"/>
+<text x="701" y="919" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#34433e" text-anchor="start" font-weight="400">iROAS</text>
+<rect x="124" y="946" width="458" height="138" fill="none" rx="0"/>
+<line x1="124" y1="946.0" x2="582" y2="946.0" stroke="#d7cdbb" stroke-width="1"/>
+<text x="116" y="949.0" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">$200k</text>
+<line x1="124" y1="980.5" x2="582" y2="980.5" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="116" y="983.5" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">$150k</text>
+<line x1="124" y1="1015.0" x2="582" y2="1015.0" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="116" y="1018.0" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">$100k</text>
+<line x1="124" y1="1049.5" x2="582" y2="1049.5" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="116" y="1052.5" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">$50k</text>
+<line x1="124" y1="1084.0" x2="582" y2="1084.0" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="116" y="1087.0" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">$0</text>
+<text x="124.0" y="1101" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="start" font-weight="400">01/05</text>
+<text x="353.0" y="1101" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="middle" font-weight="400">02/16</text>
+<text x="582.0" y="1101" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="end" font-weight="400">03/29</text>
+<polyline points="124.00,979.01 135.74,973.38 147.49,979.01 159.23,980.82 170.97,985.39 182.72,987.87 194.46,976.76 206.21,973.42 217.95,982.02 229.69,984.08 241.44,985.91 253.18,985.77 264.92,975.17 276.67,974.89 288.41,985.59 300.15,986.41 311.90,985.06 323.64,983.44 335.38,974.76 347.13,977.58 358.87,989.05 370.62,987.41 382.36,983.19 394.10,981.57 405.85,975.75 417.59,981.04 429.33,991.74 441.08,986.99 452.82,980.86 464.56,980.72 476.31,978.08 488.05,984.61 499.79,993.21 511.54,985.40 523.28,978.76 535.03,981.24 546.77,981.35 558.51,987.62 570.26,993.25 582.00,983.15" fill="none" stroke="#1e665a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.00,1015.26 135.74,1010.89 147.49,1016.20 159.23,1018.52 170.97,1018.61 182.72,1019.76 194.46,1014.07 206.21,1011.44 217.95,1018.28 229.69,1020.18 241.44,1018.38 253.18,1018.33 264.92,1013.50 276.67,1012.81 288.41,1020.45 300.15,1021.10 311.90,1017.42 323.64,1017.01 335.38,1013.76 347.13,1014.77 358.87,1022.30 370.62,1021.14 382.36,1016.03 394.10,1016.21 405.85,1014.87 417.59,1016.96 429.33,1023.48 441.08,1020.40 452.82,1014.63 464.56,1016.17 476.31,1016.67 488.05,1018.96 499.79,1023.82 511.54,1019.12 523.28,1013.62 535.03,1017.01 546.77,1018.83 558.51,1020.40 570.26,1023.32 582.00,1017.67" fill="none" stroke="#c9563f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.00,1058.91 135.74,1057.77 147.49,1058.72 159.23,1059.24 170.97,1060.88 182.72,1059.26 194.46,1058.70 206.21,1057.80 217.95,1058.87 229.69,1060.38 241.44,1059.89 253.18,1059.58 264.92,1057.54 276.67,1058.65 288.41,1059.21 300.15,1060.50 311.90,1059.94 323.64,1058.28 335.38,1058.32 347.13,1058.24 358.87,1060.49 370.62,1059.94 382.36,1059.57 394.10,1058.03 405.85,1057.99 417.59,1059.60 429.33,1059.92 441.08,1060.50 452.82,1058.26 464.56,1058.30 476.31,1058.31 488.05,1059.90 499.79,1060.54 511.54,1059.19 523.28,1058.67 535.03,1057.53 546.77,1059.56 558.51,1059.91 570.26,1060.34 582.00,1058.91" fill="none" stroke="#ac7b2d" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="946" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<line x1="686.0" y1="954" x2="686.0" y2="1095" stroke="#d7cdbb" stroke-width="1"/>
+<text x="686.0" y="1112" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="middle" font-weight="400">0x</text>
+<line x1="736.0" y1="954" x2="736.0" y2="1095" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="736.0" y="1112" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="middle" font-weight="400">2x</text>
+<line x1="786.0" y1="954" x2="786.0" y2="1095" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="786.0" y="1112" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="middle" font-weight="400">4x</text>
+<line x1="836.0" y1="954" x2="836.0" y2="1095" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="836.0" y="1112" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="middle" font-weight="400">6x</text>
+<line x1="886.0" y1="954" x2="886.0" y2="1095" stroke="#d7cdbb" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="886.0" y="1112" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="middle" font-weight="400">8x</text>
+<text x="680" y="967" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">品牌搜索</text>
+<rect x="686" y="958" width="181.25" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="967" width="43.0" height="7" fill="#c9563f" rx="0"/>
+<text x="680" y="990" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">效果搜索</text>
+<rect x="686" y="981" width="115.25000000000001" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="990" width="95.25" height="7" fill="#c9563f" rx="0"/>
+<text x="680" y="1013" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">社交信息流</text>
+<rect x="686" y="1004" width="85.5" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="1013" width="68.5" height="7" fill="#c9563f" rx="0"/>
+<text x="680" y="1036" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">程序化展示</text>
+<rect x="686" y="1027" width="58.25" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="1036" width="30.5" height="7" fill="#c9563f" rx="0"/>
+<text x="680" y="1059" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">在线视频</text>
+<rect x="686" y="1050" width="66.0" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="1059" width="42.25" height="7" fill="#c9563f" rx="0"/>
+<text x="680" y="1082" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="600">联盟营销</text>
+<rect x="686" y="1073" width="99.75" height="7" fill="#1e665a" rx="0"/>
+<rect x="686" y="1082" width="72.5" height="7" fill="#c9563f" rx="0"/>
+<rect x="88" y="1142" width="832" height="186" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<text x="104" y="1164" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">FIG. 03</text>
+<text x="104" y="1185" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="17" fill="#102a25" text-anchor="start" font-weight="700">市场 × 渠道增量效率</text>
+<text x="904" y="1166" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="end" font-weight="400">iROAS  ·  虚线单元为代理校准</text>
+<text x="104" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="start" font-weight="700">市场</text>
+<text x="233.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">品牌</text>
+<text x="351.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">效果</text>
+<text x="469.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">社交</text>
+<text x="587.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">程序</text>
+<text x="705.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">视频</text>
+<text x="823.0" y="1196" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#34433e" text-anchor="middle" font-weight="700">联盟</text>
+<text x="164" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="end" font-weight="700">美国</text>
+<rect x="174" y="1206" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="232.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.90</text>
+<rect x="292" y="1206" width="116" height="20" fill="#2f665c" rx="0"/>
+<text x="350.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#fdf8ed" text-anchor="middle" font-weight="700">4.01</text>
+<rect x="410" y="1206" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="468.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.90</text>
+<rect x="528" y="1206" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="586.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.30</text>
+<rect x="646" y="1206" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="704.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.77</text>
+<rect x="764" y="1206" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="822.0" y="1220" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.02</text>
+<text x="164" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="end" font-weight="700">英国</text>
+<rect x="174" y="1228" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="232.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.56</text>
+<rect x="292" y="1228" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="350.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.62</text>
+<rect x="410" y="1228" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="468.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.59</text>
+<rect x="528" y="1228" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="586.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.13</text>
+<rect x="646" y="1228" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="704.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.61</text>
+<rect x="764" y="1228" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="822.0" y="1242" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.77</text>
+<text x="164" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="end" font-weight="700">德国</text>
+<rect x="174" y="1250" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="232.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.90</text>
+<rect x="292" y="1250" width="116" height="20" fill="#2f665c" rx="0"/>
+<text x="350.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#fdf8ed" text-anchor="middle" font-weight="700">3.98</text>
+<rect x="410" y="1250" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="468.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.01</text>
+<rect x="528" y="1250" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="586.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.34</text>
+<rect x="646" y="1250" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="704.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.90</text>
+<rect x="764" y="1250" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="822.0" y="1264" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.03</text>
+<text x="164" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="end" font-weight="700">日本</text>
+<rect x="174" y="1272" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="232.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.51</text>
+<rect x="292" y="1272" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="350.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.32</text>
+<rect x="410" y="1272" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="468.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.21</text>
+<rect x="528" y="1272" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="586.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.06</text>
+<rect x="646" y="1272" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="704.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.55</text>
+<rect x="648" y="1274" width="112" height="16" fill="none" rx="0" stroke="#f7f1e4" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="764" y="1272" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="822.0" y="1286" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.49</text>
+<text x="164" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="end" font-weight="700">澳大利亚</text>
+<rect x="174" y="1294" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="232.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.98</text>
+<rect x="292" y="1294" width="116" height="20" fill="#2f665c" rx="0"/>
+<text x="350.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#fdf8ed" text-anchor="middle" font-weight="700">4.34</text>
+<rect x="410" y="1294" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="468.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.25</text>
+<rect x="528" y="1294" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="586.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">1.41</text>
+<rect x="646" y="1294" width="116" height="20" fill="#eadfbe" rx="0"/>
+<text x="704.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">2.02</text>
+<rect x="764" y="1294" width="116" height="20" fill="#c7d7c0" rx="0"/>
+<text x="822.0" y="1308" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="middle" font-weight="700">3.17</text>
+<rect x="766" y="1296" width="112" height="16" fill="none" rx="0" stroke="#f7f1e4" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="104" y="1317" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">&lt;1.0</text>
+<rect x="128" y="1311" width="9" height="6" fill="#efd8ce" rx="0"/>
+<text x="166" y="1317" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">1–2</text>
+<rect x="190" y="1311" width="9" height="6" fill="#eadfbe" rx="0"/>
+<text x="228" y="1317" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">2–3</text>
+<rect x="252" y="1311" width="9" height="6" fill="#c7d7c0" rx="0"/>
+<text x="290" y="1317" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">3–4</text>
+<rect x="314" y="1311" width="9" height="6" fill="#87afa1" rx="0"/>
+<text x="352" y="1317" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">≥4.0</text>
+<rect x="386" y="1311" width="9" height="6" fill="#2f665c" rx="0"/>
+<rect x="88" y="1340" width="832" height="206" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<text x="104" y="1362" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">FIG. 04</text>
+<text x="104" y="1384" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="17" fill="#102a25" text-anchor="start" font-weight="700">广告系列明细</text>
+<rect x="800" y="1354" width="100" height="24" fill="#102a25" rx="0"/>
+<text x="850" y="1370" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="middle" font-weight="700">导出当前日级明细 CSV</text>
+<rect x="100" y="1394" width="808" height="24" fill="#102a25" rx="0"/>
+<text x="108" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="start" font-weight="600">广告系列</text>
+<text x="418" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="end" font-weight="600">花费</text>
+<text x="526" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="end" font-weight="600">平台 ROAS</text>
+<text x="626" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="end" font-weight="600">iROAS</text>
+<text x="764" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="end" font-weight="600">增量收入</text>
+<text x="900" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="end" font-weight="600">增量利润</text>
+<rect x="100" y="1418" width="808" height="27" fill="#fbf7ee" rx="0"/>
+<line x1="100" y1="1445" x2="908" y2="1445" stroke="#e6ddcc" stroke-width="1"/>
+<text x="108" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">US-PS-01</text>
+<text x="108" y="1443" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<text x="192" y="1435" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">美国 · 效果搜索</text>
+<text x="418" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$226,806</text>
+<text x="526" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">4.75x</text>
+<text x="626" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">4.01x</text>
+<text x="764" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$910,108</text>
+<text x="900" y="1435" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$155,440</text>
+<rect x="100" y="1445" width="808" height="27" fill="#f4eee2" rx="0"/>
+<line x1="100" y1="1472" x2="908" y2="1472" stroke="#e6ddcc" stroke-width="1"/>
+<text x="108" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">US-PS-02</text>
+<text x="108" y="1470" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<text x="192" y="1462" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">美国 · 效果搜索</text>
+<text x="418" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$177,936</text>
+<text x="526" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">4.76x</text>
+<text x="626" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">4.02x</text>
+<text x="764" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$714,730</text>
+<text x="900" y="1462" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$122,251</text>
+<rect x="100" y="1472" width="808" height="27" fill="#fbf7ee" rx="0"/>
+<line x1="100" y1="1499" x2="908" y2="1499" stroke="#e6ddcc" stroke-width="1"/>
+<text x="108" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">US-SO-01</text>
+<text x="108" y="1497" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<text x="192" y="1489" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">美国 · 社交信息流</text>
+<text x="418" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$174,974</text>
+<text x="526" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">3.51x</text>
+<text x="626" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">2.90x</text>
+<text x="764" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$508,267</text>
+<text x="900" y="1489" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$38,498</text>
+<rect x="100" y="1499" width="808" height="27" fill="#f4eee2" rx="0"/>
+<line x1="100" y1="1526" x2="908" y2="1526" stroke="#e6ddcc" stroke-width="1"/>
+<text x="108" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">US-BS-01</text>
+<text x="108" y="1524" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<text x="192" y="1516" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">美国 · 品牌搜索</text>
+<text x="418" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$113,659</text>
+<text x="526" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">7.49x</text>
+<text x="626" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">1.90x</text>
+<text x="764" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$216,495</text>
+<text x="900" y="1516" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#a9422f" text-anchor="end" font-weight="400">−$22,731</text>
+<rect x="100" y="1526" width="808" height="27" fill="#fbf7ee" rx="0"/>
+<line x1="100" y1="1553" x2="908" y2="1553" stroke="#e6ddcc" stroke-width="1"/>
+<text x="108" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">UK-PS-01</text>
+<text x="108" y="1551" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1" fill="#60675e" text-anchor="start" font-weight="400"></text>
+<text x="192" y="1543" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7" fill="#60675e" text-anchor="start" font-weight="400">英国 · 效果搜索</text>
+<text x="418" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$87,331</text>
+<text x="526" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">4.31x</text>
+<text x="626" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">3.59x</text>
+<text x="764" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$313,853</text>
+<text x="900" y="1543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.5" fill="#102a25" text-anchor="end" font-weight="400">$44,488</text>
+<text x="104" y="1596" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="start" font-weight="400">当前筛选下 60 个广告系列 · 按花费降序 · 表格可左右滑动</text>
+<text x="104" y="1618" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="start" font-weight="400">Calibration: 28 exact / 2 proxy / 0 uncalibrated  ·  W2 completed 2026-03-29</text>
+<rect x="960" y="490" width="416" height="1134" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<rect x="960" y="490" width="416" height="78" fill="#102a25" rx="0"/>
+<text x="982" y="522" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="25" fill="#f7f1e4" text-anchor="start" font-weight="700" letter-spacing="0.03em">增投台</text>
+<text x="982" y="543" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#b9cec7" text-anchor="start" font-weight="700" letter-spacing="0.1em">BUDGET / 2026-04</text>
+<text x="1110" y="526" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#9bb5ad" text-anchor="start" font-weight="500">01 复盘</text>
+<text x="1176" y="526" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="10.5" fill="#f7f1e4" text-anchor="start" font-weight="600">02 预算规划</text>
+<line x1="1176" y1="539" x2="1240" y2="539" stroke="#c9563f" stroke-width="3"/>
+<text x="982" y="582" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.12em">02 / PLAN</text>
+<text x="982" y="608" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="21.5" fill="#102a25" text-anchor="start" font-weight="700">锁定品牌词，</text>
+<text x="982" y="635" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="21.5" fill="#102a25" text-anchor="start" font-weight="700">把边际预算挪到更有效的地方</text>
+<text x="982" y="655" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.5" fill="#34433e" text-anchor="start" font-weight="400">响应曲线作为已校准输入 · 不重新拟合 MMM</text>
+<rect x="980" y="668" width="376" height="176" fill="#102a25" rx="0"/>
+<text x="998" y="690" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#e1a08f" text-anchor="start" font-weight="700" letter-spacing="0.1em">INPUT</text>
+<text x="998" y="711" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" fill="#f7f1e4" text-anchor="start" font-weight="600">4 月总预算</text>
+<text x="1340" y="690" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#eadfbe" text-anchor="end" font-weight="700">约束内优化</text>
+<text x="1000" y="745" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="30" fill="#f7f1e4" text-anchor="start" font-weight="700" letter-spacing="-0.04em">$1,160,000</text>
+<line x1="1000" y1="766" x2="1336" y2="766" stroke="#526b64" stroke-width="3"/>
+<line x1="1000" y1="766" x2="1182" y2="766" stroke="#c9563f" stroke-width="3"/>
+<circle cx="1182" cy="766" r="6" fill="#f7f1e4"/>
+<text x="1000" y="784" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#a9c0b8" text-anchor="start" font-weight="400">$810,000</text>
+<text x="1336" y="784" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#a9c0b8" text-anchor="end" font-weight="400">$1,495,000</text>
+<text x="1000" y="806" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.5" fill="#b9cec7" text-anchor="start" font-weight="400">当前锁定 1 个渠道；锁定渠道保留现行计划预算</text>
+<rect x="996" y="817" width="70" height="20" fill="#102a25" rx="0" stroke="#6d877f" stroke-width="1"/>
+<text x="1031" y="831" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#f7f1e4" text-anchor="middle" font-weight="700">恢复默认</text>
+<rect x="980" y="856" width="184" height="62" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="980" y1="856" x2="1164" y2="856" stroke="#102a25" stroke-width="2"/>
+<text x="990" y="873" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="600">建议分配后的增量收入</text>
+<text x="990" y="901" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$3,142,437</text>
+<rect x="1172" y="856" width="184" height="62" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="1172" y1="856" x2="1356" y2="856" stroke="#102a25" stroke-width="2"/>
+<text x="1182" y="873" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="600">增量利润</text>
+<text x="1182" y="901" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$159,823</text>
+<rect x="980" y="926" width="184" height="62" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="980" y1="926" x2="1164" y2="926" stroke="#102a25" stroke-width="2"/>
+<text x="990" y="943" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="600">较当前计划的增量收入</text>
+<text x="990" y="971" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">+$89,294</text>
+<rect x="1172" y="926" width="184" height="62" fill="#fbf7ee" rx="0" stroke="#d7cdbb" stroke-width="1"/>
+<line x1="1172" y1="926" x2="1356" y2="926" stroke="#102a25" stroke-width="2"/>
+<text x="1182" y="943" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="start" font-weight="600">锁定预算</text>
+<text x="1182" y="971" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" fill="#102a25" text-anchor="start" font-weight="700" letter-spacing="-0.03em">$180,000</text>
+<text x="982" y="1016" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">PLAN TABLE</text>
+<text x="982" y="1039" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="17" fill="#102a25" text-anchor="start" font-weight="700">渠道预算重分配</text>
+<text x="1340" y="1023" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="end" font-weight="400">金额 USD</text>
+<rect x="980" y="1050" width="376" height="26" fill="#102a25" rx="0"/>
+<text x="988" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="start" font-weight="600">渠道</text>
+<text x="1100" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="start" font-weight="600">锁定</text>
+<text x="1190" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="end" font-weight="600">当前计划</text>
+<text x="1250" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="end" font-weight="600">建议分配</text>
+<text x="1298" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="end" font-weight="600">变化</text>
+<text x="1350" y="1067" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.8" fill="#f7f1e4" text-anchor="end" font-weight="600">边际 iROAS</text>
+<rect x="980" y="1076" width="376" height="39" fill="#f8eeea" rx="0"/>
+<line x1="980" y1="1115" x2="1356" y2="1115" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1092" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">品牌搜索</text>
+<text x="990" y="1105" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="5.8" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.04em">LOCKED</text>
+<rect x="1104" y="1088" width="9" height="9" fill="none" rx="0" stroke="#c9563f" stroke-width="1"/>
+<line x1="1106" y1="1091" x2="1110" y2="1095" stroke="#a9422f" stroke-width="1.5"/>
+<line x1="1110" y1="1095" x2="1115" y2="1090" stroke="#a9422f" stroke-width="1.5"/>
+<text x="1190" y="1099" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$180,000</text>
+<text x="1250" y="1099" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$180,000</text>
+<text x="1298" y="1099" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$0</text>
+<text x="1350" y="1099" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">0.90x</text>
+<rect x="980" y="1115" width="376" height="39" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1154" x2="1356" y2="1154" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1131" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">效果搜索</text>
+<rect x="1104" y="1127" width="9" height="9" fill="none" rx="0" stroke="#b6aa93" stroke-width="1"/>
+<text x="1190" y="1138" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$340,000</text>
+<text x="1250" y="1138" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$423,887</text>
+<text x="1298" y="1138" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">+$83,887</text>
+<text x="1350" y="1138" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">1.67x</text>
+<rect x="980" y="1154" width="376" height="39" fill="#fbf7ee" rx="0"/>
+<line x1="980" y1="1193" x2="1356" y2="1193" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1170" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">社交信息流</text>
+<rect x="1104" y="1166" width="9" height="9" fill="none" rx="0" stroke="#b6aa93" stroke-width="1"/>
+<text x="1190" y="1177" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$280,000</text>
+<text x="1250" y="1177" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$301,347</text>
+<text x="1298" y="1177" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">+$21,347</text>
+<text x="1350" y="1177" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">1.67x</text>
+<rect x="980" y="1193" width="376" height="39" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1232" x2="1356" y2="1232" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1209" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">程序化展示</text>
+<rect x="1104" y="1205" width="9" height="9" fill="none" rx="0" stroke="#b6aa93" stroke-width="1"/>
+<text x="1190" y="1216" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$140,000</text>
+<text x="1250" y="1216" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$80,000</text>
+<text x="1298" y="1216" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="end" font-weight="400">−$60,000</text>
+<text x="1350" y="1216" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">1.12x</text>
+<rect x="980" y="1232" width="376" height="39" fill="#fbf7ee" rx="0"/>
+<line x1="980" y1="1271" x2="1356" y2="1271" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1248" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">在线视频</text>
+<rect x="1104" y="1244" width="9" height="9" fill="none" rx="0" stroke="#b6aa93" stroke-width="1"/>
+<text x="1190" y="1255" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$105,000</text>
+<text x="1250" y="1255" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$65,000</text>
+<text x="1298" y="1255" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="end" font-weight="400">−$40,000</text>
+<text x="1350" y="1255" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">1.32x</text>
+<rect x="980" y="1271" width="376" height="39" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1310" x2="1356" y2="1310" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1287" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8" fill="#102a25" text-anchor="start" font-weight="700">联盟营销</text>
+<rect x="1104" y="1283" width="9" height="9" fill="none" rx="0" stroke="#b6aa93" stroke-width="1"/>
+<text x="1190" y="1294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">$115,000</text>
+<text x="1250" y="1294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="700">$109,767</text>
+<text x="1298" y="1294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#a9422f" text-anchor="end" font-weight="400">−$5,233</text>
+<text x="1350" y="1294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#102a25" text-anchor="end" font-weight="400">1.67x</text>
+<text x="982" y="1344" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#a9422f" text-anchor="start" font-weight="700" letter-spacing="0.1em">RESPONSE CURVES</text>
+<text x="1340" y="1344" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7" fill="#60675e" text-anchor="end" font-weight="400">R(B) = S × (1 − exp(−B / K))</text>
+<rect x="980" y="1354" width="376" height="22" fill="#34433e" rx="0"/>
+<text x="990" y="1369" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" fill="#f7f1e4" text-anchor="600" font-weight="400">渠道</text>
+<text x="1210" y="1369" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" fill="#f7f1e4" text-anchor="end" font-weight="600">S（增量收入上限）</text>
+<text x="1348" y="1369" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" fill="#f7f1e4" text-anchor="end" font-weight="600">K（半饱和花费）</text>
+<rect x="980" y="1376" width="376" height="20" fill="#fbf7ee" rx="0"/>
+<line x1="980" y1="1396" x2="1356" y2="1396" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1390" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">品牌搜索</text>
+<text x="1210" y="1390" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$440,000</text>
+<text x="1348" y="1390" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$180,000</text>
+<rect x="980" y="1396" width="376" height="20" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1416" x2="1356" y2="1416" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1410" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">效果搜索</text>
+<text x="1210" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$1,980,000</text>
+<text x="1348" y="1410" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$340,000</text>
+<rect x="980" y="1416" width="376" height="20" fill="#fbf7ee" rx="0"/>
+<line x1="980" y1="1436" x2="1356" y2="1436" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1430" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">社交信息流</text>
+<text x="1210" y="1430" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$1,375,000</text>
+<text x="1348" y="1430" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$280,000</text>
+<rect x="980" y="1436" width="376" height="20" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1456" x2="1356" y2="1456" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1450" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">程序化展示</text>
+<text x="1210" y="1450" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$277,000</text>
+<text x="1348" y="1450" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$140,000</text>
+<rect x="980" y="1456" width="376" height="20" fill="#fbf7ee" rx="0"/>
+<line x1="980" y1="1476" x2="1356" y2="1476" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1470" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">在线视频</text>
+<text x="1210" y="1470" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$258,000</text>
+<text x="1348" y="1470" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$105,000</text>
+<rect x="980" y="1476" width="376" height="20" fill="#f4eee2" rx="0"/>
+<line x1="980" y1="1496" x2="1356" y2="1496" stroke="#e6ddcc" stroke-width="1"/>
+<text x="990" y="1490" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.4" fill="#102a25" text-anchor="start" font-weight="400">联盟营销</text>
+<text x="1210" y="1490" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$500,000</text>
+<text x="1348" y="1490" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.4" fill="#102a25" text-anchor="end" font-weight="400">$115,000</text>
+<text x="982" y="1534" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="400">目标：总预算固定时最大化 ΣR_c(B_c)。锁定渠道保留现行预算，</text>
+<text x="982" y="1550" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.2" fill="#34433e" text-anchor="start" font-weight="400">未锁定渠道在上下限内按等边际收益重新分配；不可行时明确报错。</text>
+<line x1="980" y1="1568" x2="1356" y2="1568" stroke="#d7cdbb" stroke-width="1"/>
+<text x="982" y="1588" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="7.2" fill="#60675e" text-anchor="start" font-weight="600">CURRENT PLAN   $3,053,142  /  +$89,294</text>
+<text x="982" y="1608" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="7.2" fill="#60675e" text-anchor="start" font-weight="400">历史口径用实测，前瞻曲线只用于规划，不混加。</text>
+<line x1="64" y1="1652" x2="1376" y2="1652" stroke="#d7cdbb" stroke-width="1"/>
+<text x="64" y="1688" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.8" fill="#60675e" text-anchor="start" font-weight="700" letter-spacing="0.06em">VISUAL REFERENCE  /  EDITORIAL TRADING DESK  /  SELF-DRAWN SVG + CSS  /  NO EXTERNAL IMAGERY</text>
+<text x="1376" y="1688" font-family="'Iowan Old Style','Palatino Linotype','Noto Serif CJK SC','SimSun',Georgia,serif" font-size="16" fill="#102a25" text-anchor="end" font-weight="700">增投台 · 2026 Q1</text>
+<text x="64" y="1714" font-family="'Avenir Next','Segoe UI','Microsoft YaHei','PingFang SC',sans-serif" font-size="8.8" fill="#60675e" text-anchor="start" font-weight="400">Direction, not a pixel-for-pixel contract. The reference implementation carries this system into interactive states.</text>
+</svg>

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="增投台：用增量 ROAS 复盘跨渠道广告投放，并在约束下重分配下一月预算。">
+  <title>增投台 · Incrementality Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div class="masthead__brand">
+        <p class="kicker">INCREMENTALITY DESK / Q1 2026</p>
+        <h1>增投台</h1>
+        <p class="subtitle">跨渠道投放复盘与增量预算再分配</p>
+      </div>
+      <div class="masthead__meta" aria-label="数据与场景">
+        <span class="badge">SYNTHETIC DATA</span>
+        <p>84 天 · 5 市场 · 6 渠道</p>
+        <p class="mono">2026.01.05 — 03.29</p>
+      </div>
+    </div>
+    <div class="masthead__rule">
+      <nav class="tabs" role="tablist" aria-label="视图">
+        <button class="tab is-active" id="tab-review" role="tab" aria-selected="true" aria-controls="panel-review" data-view="review">01 复盘</button>
+        <button class="tab" id="tab-plan" role="tab" aria-selected="false" aria-controls="panel-plan" data-view="plan" tabindex="-1">02 预算规划</button>
+      </nav>
+      <p class="masthead__note">增量收入 = 平台归因收入 × 单元增量系数</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="view" id="panel-review" role="tabpanel" aria-labelledby="tab-review">
+      <div class="review-head">
+        <div class="section-head">
+          <p class="eyebrow">01 / REVIEW</p>
+          <h2>先看清楚，再决定加投到哪里</h2>
+          <p class="lede">平台 ROAS 回答“被记了多少”，iROAS 回答“多投一元真正带回了多少”。两者必须并排看。</p>
+        </div>
+        <div class="filter-panel" aria-label="复盘筛选">
+          <div class="filter-row">
+            <div class="field">
+              <label for="date-start">开始日期</label>
+              <input type="date" id="date-start" aria-describedby="range-error">
+            </div>
+            <div class="field">
+              <label for="date-end">结束日期</label>
+              <input type="date" id="date-end" aria-describedby="range-error">
+            </div>
+            <div class="field">
+              <label for="market-filter">市场</label>
+              <select id="market-filter"></select>
+            </div>
+            <div class="field">
+              <label for="channel-filter">渠道</label>
+              <select id="channel-filter"></select>
+            </div>
+            <div class="field field--search">
+              <label for="campaign-search">广告系列搜索</label>
+              <input type="search" id="campaign-search" placeholder="例如 JP-PS-01" autocomplete="off">
+            </div>
+            <button class="button button--quiet filter-reset" id="reset-filters" type="button">清除筛选</button>
+          </div>
+          <p class="field-error" id="range-error" role="alert" hidden>开始日期不能晚于结束日期。</p>
+        </div>
+      </div>
+
+      <div class="status-line" aria-live="polite">
+        <span id="range-note">—</span>
+        <span id="cutoff-note">—</span>
+        <span id="result-count">—</span>
+      </div>
+
+      <section class="kpi-grid" aria-label="复盘核心指标">
+        <article class="kpi">
+          <p class="kpi__label">投放花费</p>
+          <p class="kpi__value" data-kpi="spend" data-value="">—</p>
+          <p class="kpi__note">已按发生日汇率折算为 USD</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi__label">平台归因收入</p>
+          <p class="kpi__value" data-kpi="platform_revenue" data-value="">—</p>
+          <p class="kpi__note">平台报表口径</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi__label">增量收入</p>
+          <p class="kpi__value" data-kpi="incremental_revenue" data-value="">—</p>
+          <p class="kpi__note">平台归因收入 × 单元增量系数</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi__label">平台 ROAS</p>
+          <p class="kpi__value" data-kpi="platform_roas" data-value="">—</p>
+          <p class="kpi__note">平台归因收入 ÷ 花费</p>
+        </article>
+        <article class="kpi kpi--ink">
+          <p class="kpi__label">增量 ROAS <span class="kpi__flag">iROAS</span></p>
+          <p class="kpi__value" data-kpi="iroas" data-value="">—</p>
+          <p class="kpi__note">增量收入 ÷ 花费</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi__label">增量利润</p>
+          <p class="kpi__value" data-kpi="incremental_profit" data-value="">—</p>
+          <p class="kpi__note">增量收入 × 42% − 花费</p>
+        </article>
+      </section>
+
+      <div class="quality-strip">
+        <p id="calibration-note" class="quality-note" aria-live="polite">—</p>
+        <span class="quality-key"><i class="key key--exact"></i>实测</span>
+        <span class="quality-key"><i class="key key--proxy"></i>代理校准</span>
+        <span class="quality-key"><i class="key key--none"></i>不可校准</span>
+      </div>
+
+      <div class="chart-grid">
+        <article class="panel chart-panel chart-panel--wide">
+          <div class="panel__head">
+            <div>
+              <p class="panel__no">FIG. 01</p>
+              <h3>每日花费与收入</h3>
+            </div>
+            <p class="panel__meta">USD / 日</p>
+          </div>
+          <div class="legend" aria-label="图例">
+            <span><i class="legend__line legend__line--spend"></i>花费</span>
+            <span><i class="legend__line legend__line--platform"></i>平台收入</span>
+            <span><i class="legend__line legend__line--incremental"></i>增量收入</span>
+          </div>
+          <div class="chart-wrap" id="trend-chart-wrap"></div>
+          <p class="chart-empty" id="trend-empty" hidden>当前筛选下没有可绘制的日数据。</p>
+        </article>
+
+        <article class="panel chart-panel">
+          <div class="panel__head">
+            <div>
+              <p class="panel__no">FIG. 02</p>
+              <h3>渠道效率对照</h3>
+            </div>
+            <p class="panel__meta">ROAS</p>
+          </div>
+          <div class="legend" aria-label="图例">
+            <span><i class="legend__bar legend__bar--platform"></i>平台 ROAS</span>
+            <span><i class="legend__bar legend__bar--incremental"></i>iROAS</span>
+          </div>
+          <div class="chart-wrap" id="efficiency-chart-wrap"></div>
+          <p class="chart-empty" id="efficiency-empty" hidden>当前筛选下没有可比较的渠道。</p>
+        </article>
+      </div>
+
+      <article class="panel heatmap-panel">
+        <div class="panel__head">
+          <div>
+            <p class="panel__no">FIG. 03</p>
+            <h3>市场 × 渠道增量效率</h3>
+          </div>
+          <p class="panel__meta">iROAS · 虚线单元为代理校准</p>
+        </div>
+        <div class="heatmap-wrap" id="heatmap-wrap">
+          <div class="heatmap-host" id="heatmap" data-chart="heatmap"></div>
+        </div>
+        <p class="chart-empty" id="heatmap-empty" hidden>当前筛选下没有可绘制的市场 × 渠道单元。</p>
+        <div class="heat-legend" aria-label="iROAS 色阶">
+          <span>&lt;1.0</span><span>1–2</span><span>2–3</span><span>3–4</span><span>≥4.0</span>
+        </div>
+      </article>
+
+      <article class="panel table-panel">
+        <div class="panel__head panel__head--table">
+          <div>
+            <p class="panel__no">FIG. 04</p>
+            <h3>广告系列明细</h3>
+          </div>
+          <button class="button" id="export-detail" type="button">导出当前日级明细 CSV</button>
+        </div>
+        <div class="table-scroll" id="table-scroll" tabindex="0" aria-label="广告系列聚合表，可横向滚动">
+          <table id="campaign-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-campaign" aria-sort="descending">
+                  <button class="sort" type="button" data-sort="campaign_id">广告系列</button>
+                </th>
+                <th scope="col" class="num" aria-sort="none">
+                  <button class="sort" type="button" data-sort="spend">花费</button>
+                </th>
+                <th scope="col" class="num" aria-sort="none">
+                  <button class="sort" type="button" data-sort="platform_roas">平台 ROAS</button>
+                </th>
+                <th scope="col" class="num" aria-sort="none">
+                  <button class="sort" type="button" data-sort="iroas">iROAS</button>
+                </th>
+                <th scope="col" class="num" aria-sort="none">
+                  <button class="sort" type="button" data-sort="incremental">增量收入</button>
+                </th>
+                <th scope="col" class="num" aria-sort="none">
+                  <button class="sort" type="button" data-sort="incremental_profit">增量利润</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="campaign-body"></tbody>
+          </table>
+        </div>
+        <p class="table-foot" id="campaign-count" aria-live="polite">—</p>
+      </article>
+
+      <details class="method">
+        <summary>口径与限制</summary>
+        <div class="method__body">
+          <p>金额按投放发生日汇率折算 USD。增量系数以两轮 geo-lift 测试中 treatment/control 的人均业务收入差为起点；只在所选分析截止日之前选择已完成的每市场 × 渠道最新测试。缺测单元向同渠道其他市场借力，按测试期花费加权并明确标记“代理校准”。</p>
+          <p>历史增量利润 = 增量收入 × 42% 毛利 − 投放花费。页面只展示由输入文件推导的结果，不连接广告平台、不发起网络请求，也不修改原始数据。</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="view" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+      <div class="section-head section-head--plan">
+        <p class="eyebrow">02 / PLAN</p>
+        <h2>锁定品牌词，把边际预算挪到更有效的地方</h2>
+        <p class="lede">响应曲线是 MMM 校准输入，本页只做约束内再分配，不重新拟合模型。历史增量与前瞻曲线是两套口径，不相互替代。</p>
+      </div>
+
+      <div class="plan-layout">
+        <article class="panel panel--ink budget-panel">
+          <div class="panel__head">
+            <div>
+              <p class="panel__no">INPUT</p>
+              <h3>4 月总预算</h3>
+            </div>
+            <span class="badge badge--light">约束内优化</span>
+          </div>
+          <output class="budget-output" id="total-budget-value" for="total-budget">—</output>
+          <input type="range" id="total-budget" class="budget-range" aria-label="4 月总预算" step="5000">
+          <div class="range-ends" aria-hidden="true">
+            <span id="budget-min">—</span>
+            <span id="budget-max">—</span>
+          </div>
+          <p class="field-note" id="budget-note">系统会在渠道预算上下限之间寻找等边际收益分配。</p>
+          <div class="plan-actions">
+            <button class="button button--light" id="reset-plan" type="button">恢复默认</button>
+          </div>
+        </article>
+
+        <div class="plan-side">
+          <section class="plan-stats" aria-label="预算规划结果">
+            <article class="stat">
+              <p class="stat__label">建议分配后的增量收入</p>
+              <p class="stat__value" id="plan-revenue" data-value="">—</p>
+            </article>
+            <article class="stat">
+              <p class="stat__label">增量利润</p>
+              <p class="stat__value" id="plan-profit" data-value="">—</p>
+            </article>
+            <article class="stat">
+              <p class="stat__label">较当前计划的增量收入</p>
+              <p class="stat__value" id="plan-lift" data-value="">—</p>
+            </article>
+            <article class="stat">
+              <p class="stat__label">锁定预算</p>
+              <p class="stat__value" id="plan-locked">—</p>
+            </article>
+          </section>
+          <p class="panel-note" id="plan-objective">目标：在总预算与渠道上下限约束下最大化总增量收入。</p>
+        </div>
+      </div>
+
+      <p class="plan-warning" id="plan-warning" role="alert" hidden></p>
+
+      <article class="panel plan-table-panel">
+        <div class="panel__head">
+          <div>
+            <p class="panel__no">PLAN TABLE</p>
+            <h3>渠道预算重分配</h3>
+          </div>
+          <p class="panel__meta">金额单位 USD</p>
+        </div>
+        <div class="table-scroll table-scroll--plan" tabindex="0" aria-label="渠道预算明细表，可横向滚动">
+          <table id="plan-table">
+            <thead>
+              <tr>
+                <th scope="col">渠道</th>
+                <th scope="col">锁定</th>
+                <th scope="col" class="num">当前计划</th>
+                <th scope="col" class="num">建议分配</th>
+                <th scope="col" class="num">变化</th>
+                <th scope="col" class="num">边际 iROAS</th>
+              </tr>
+            </thead>
+            <tbody id="plan-body"></tbody>
+          </table>
+        </div>
+        <p class="table-foot">锁定渠道的预算不参与再分配；解锁后重新求解。不可行时不会静默修改输入总额。</p>
+      </article>
+
+      <details class="method">
+        <summary>响应曲线参数与求解方式</summary>
+        <div class="method__body">
+          <p>每条曲线为 R(B) = S × (1 − exp(−B / K))。求解器在可行区间内用二分法求共同边际收益的影子价格；约束上下限分别截断。总预算小于锁定金额加未锁定渠道下限，或大于锁定金额加未锁定渠道上限时，页面报错。</p>
+          <div class="table-scroll table-scroll--curve">
+            <table id="curve-table">
+              <thead>
+                <tr>
+                  <th scope="col">渠道</th>
+                  <th scope="col" class="num">S（增量收入上限，USD）</th>
+                  <th scope="col" class="num">K（半饱和花费，USD）</th>
+                  <th scope="col" class="num">下限</th>
+                  <th scope="col" class="num">上限</th>
+                </tr>
+              </thead>
+              <tbody id="curve-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>增投台</strong> · Visual Coding 参考实现 · 所有数据为固定种子合成，不代表真实广告主的投放结果。</p>
+    <p>代码 MIT · 数据与文档 CC0 · 口径见 <code>input/README.md</code> 与 <code>brief.md</code>。</p>
+  </footer>
+
+  <noscript><p class="noscript">此看板需要启用 JavaScript；所有数据均为本地合成数据，不需要网络。</p></noscript>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

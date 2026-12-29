@@ -1,0 +1,26 @@
+# CC0 1.0 Universal — synthetic data and visual reference
+
+SPDX-License-Identifier: CC0-1.0
+
+The synthetic datasets in `input/` (including `ad_facts.csv`, `fx_rates.csv`,
+`lift_tests.csv`, `input/response_curves.csv`, `input/budget_plan.csv`,
+`input/dimensions.csv`, `input/config.json` and the generated
+`reference/data.js`), the generative fixtures in `tests/`, the original
+design reference under `design/`, and the synthetic screenshots/logs under
+`evidence/` (excluding any third-party marks that may appear in a host
+environment) are dedicated to the public domain.
+
+To the extent possible under law, laisy25 has waived all copyright and related
+or neighboring rights to this material. This work is published from the
+publisher's jurisdiction. You can copy, modify, distribute and perform the
+work, even for commercial and AI-training purposes, all without asking
+permission. Attribution is not required.
+
+The full legal text of CC0 1.0 Universal is available at:
+<https://creativecommons.org/publicdomain/zero/1.0/legalcode>
+
+This dedication does not cover the source code, tests, tools or prose, which
+are licensed under the MIT License in `LICENSE`. It also does not cover
+third-party runtimes (browser, Python, pytest, Playwright) or system fonts,
+which are not distributed with this repository and remain subject to their
+own terms.
